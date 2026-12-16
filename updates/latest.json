@@ -1,12 +1,12 @@
 {
-  "version": "1.0.1",
-  "manifest_seq": 2,
+  "version": "1.0.2",
+  "manifest_seq": 3,
   "published_at": "2026-12-16",
-  "installer_url": "https://github.com/david111srj/clippulse60-site/releases/download/v1.0.1/ClipPulse60_Setup_Win_x64.exe",
-  "sha256": "d9618364384b56b523fb78dcdc1ec2a269d6f49ce0eb07bde13489d934f8cb84",
-  "size": 310066937,
+  "installer_url": "https://github.com/david111srj/clippulse60-site/releases/download/v1.0.2/ClipPulse60_Setup_Win_x64.exe",
+  "sha256": "6241acbcd6e99051918524d9168c74ab959a1dc9e85e665a08b272d3615fbbd1",
+  "size": 310068193,
   "min_os": "10.0",
-  "release_notes": "ClipPulse60 1.0.1 — Street Gamer Edition (Endurecimiento de redirecciones HTTPS, bloqueo PID real en update.lock y recuperacion de runtime ante actualizaciones interrumpidas).",
+  "release_notes": "ClipPulse60 1.0.2: mayor precision en subtitulos, mejor segmentacion y sincronizacion, seleccion automatica del modelo de transcripcion segun el hardware y mejoras de estabilidad. Tus proyectos se conservan al actualizar.",
   "cuda_addon": {
     "addon_version": "12.9.2",
     "url": "https://github.com/david111srj/clippulse60-site/releases/download/v1.0.1/ClipPulse60_CUDA_Win_x64.zip",
@@ -17,5 +17,5 @@
   },
   "key_id": "upd_k1",
   "revoked_update_keys": [],
-  "sig_ed25519": "1WDch721Gj6zXJN7b8jpEXMwwVtFBxyYTnXjkyMzjuBuwg7uNrAHIsXCCuJXAOGxEJhoD-IUwQVorC6PvCETBA"
+  "sig_ed25519": "WrlbIIAhf1H-SMCnFhnLRAwi4SJP62MPibw_e-CkC9o7C-xVpuveBUuRzD2sJyisMC9_ah-kUc4Hkc4diDK1Dw"
 }
