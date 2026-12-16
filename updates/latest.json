@@ -1,0 +1,21 @@
+{
+  "version": "1.0.0",
+  "manifest_seq": 1,
+  "published_at": "2026-12-16",
+  "installer_url": "https://github.com/david111srj/clippulse60-site/releases/download/v1.0.0/ClipPulse60_Setup_Win_x64.exe",
+  "sha256": "72c99624e86f7d9278d04fb55934ff056bf9d076b13fa2099f2eb923b9f85426",
+  "size": 310065351,
+  "min_os": "10.0",
+  "release_notes": "ClipPulse60 1.0.0 — Street Gamer Edition (Instalador universal Windows 10/11 x64 + aceleración GPU NVIDIA opcional).",
+  "cuda_addon": {
+    "addon_version": "12.9.2",
+    "url": "https://github.com/david111srj/clippulse60-site/releases/download/v1.0.0/ClipPulse60_CUDA_Win_x64.zip",
+    "sha256": "d91feca5f2c9fc26e9be4857c6bdad332bc17a6d72429899a75800ebcfebc446",
+    "size": 553276091,
+    "min_driver": "528.33",
+    "min_compute_cap": 5.0
+  },
+  "key_id": "upd_k1",
+  "revoked_update_keys": [],
+  "sig_ed25519": "JksFJON7lRAV-yEBqqMjEMb-V1W3dLASABEA2MakFtDQU_Fv2NCIXu6JwvnmC1BRQQ6LVdGqN9Zs1w5hAs4wBA"
+}
