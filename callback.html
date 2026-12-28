@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="no-referrer" />
+  <title>Autorización OAuth — ClipPulse60</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-badge">CP</span>
+        <span>ClipPulse60</span>
+      </a>
+      <nav class="nav" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="terms.html">Términos de Servicio</a>
+        <a href="privacy.html">Política de Privacidad</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <article class="doc-article">
+      <h1 id="cbTitle">Verificando respuesta de autorización...</h1>
+      <p id="cbStatus">
+        Procesando el retorno oficial de OAuth 2.0 de forma local y segura.
+      </p>
+      <p class="muted" style="font-size: 0.92rem;">
+        Esta página no almacena, registra ni envía códigos de autorización, estados ni tokens a ningún servidor externo.
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" href="index.html">Volver a ClipPulse60</a>
+      </div>
+    </article>
+  </main>
+
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search || "");
+      var hasCode = params.has("code") && (params.get("code") || "").trim().length > 0;
+      var hasState = params.has("state") && (params.get("state") || "").trim().length > 0;
+      var hasError = params.has("error") && (params.get("error") || "").trim().length > 0;
+
+      var titleEl = document.getElementById("cbTitle");
+      var statusEl = document.getElementById("cbStatus");
+
+      if (hasError) {
+        titleEl.textContent = "Autorización no completada";
+        statusEl.textContent = "El proveedor devolvió un error o la autorización fue cancelada por el usuario. Puedes cerrar esta pestaña e intentarlo nuevamente desde ClipPulse60.";
+      } else if (hasCode && hasState) {
+        titleEl.textContent = "Autorización recibida correctamente";
+        statusEl.textContent = "El retorno OAuth 2.0 (code y state) fue recibido. Puedes cerrar esta pestaña y continuar en ClipPulse60.";
+      } else {
+        titleEl.textContent = "Punto de retorno OAuth de ClipPulse60";
+        statusEl.textContent = "Endpoint oficial HTTPS de ClipPulse60 listo para recibir respuestas de autorización OAuth 2.0.";
+      }
+
+      // Scrub OAuth parameters from the address bar so code/state do not persist in browser history
+      if (window.location.search && window.history && window.history.replaceState) {
+        window.history.replaceState({}, document.title, window.location.pathname);
+      }
+    })();
+  </script>
+</body>
+</html>
